@@ -1,0 +1,26 @@
+Best selected feature set
+=========================
+mood
+mood_lag1
+mood_lag2
+mood_roll5_mean
+mood_roll5_std
+circumplex.valence
+circumplex.valence_lag1
+circumplex.valence_roll5_mean
+activity
+activity_lag1
+activity_roll5_mean
+screen
+app_diversity
+entertainment_total
+appCat.office
+is_weekend
+valence_delta1
+activity_delta1
+high_activity_day
+valence_dev_from_user_mean
+screen_delta1
+
+Validation weighted F1: 0.590
+Test weighted F1: 0.524
