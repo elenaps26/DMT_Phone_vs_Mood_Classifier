@@ -1,0 +1,5 @@
+Variable,N days,NaN %,Mean,Std,Min,Max,Description
+mood_within_day_std,"1,973",0.0%,0.453,0.521,0.0,3.54,Std of raw mood readings within day (0=single reading)
+app_diversity,"1,973",0.0%,3.675,3.259,0.0,11.0,Number of distinct app categories used (0–12)
+phone_free_day,"1,973",0.0%,0.03,0.172,0.0,1.0,Screen < 5 min — data quality flag (1=yes)
+is_weekend,"1,973",0.0%,0.27,0.444,0.0,1.0,Saturday or Sunday (1=yes)
