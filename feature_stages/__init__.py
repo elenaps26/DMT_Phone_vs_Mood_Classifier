@@ -22,5 +22,13 @@ from .lstm_classifier_pipeline import (
     prepare_lstm_classifier_data,
     train_lstm_classifier,
 )
+from .lstm_regressor_pipeline import (
+    LSTMRegressorData,
+    MoodLSTMRegressor,
+    build_lstm_regression_dataloaders,
+    evaluate_lstm_regressor,
+    prepare_lstm_regressor_data,
+    train_lstm_regressor,
+)
 from .final2_feature_set import FINAL2_FEATURES, add_final2_candidate_features
 from .feature_set_comparison import get_feature_set, prepare_feature_split, quick_rf_compare
