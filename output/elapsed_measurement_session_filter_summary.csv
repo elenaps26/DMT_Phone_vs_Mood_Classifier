@@ -1,0 +1,10 @@
+metric,value
+app_session_rows_before,233401.0
+app_session_rows_after,232475.0
+flagged_sessions_removed,926.0
+user_days_affected,94.0
+baseline_final_rows,1216.0
+filtered_final_rows,1216.0
+baseline_weighted_f1,0.528
+filtered_weighted_f1,0.528
+delta_weighted_f1,0.0

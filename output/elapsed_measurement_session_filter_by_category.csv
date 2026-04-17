@@ -1,0 +1,13 @@
+variable,flagged_sessions,mean_value_flagged,mean_elapsed_seconds
+appCat.builtin,439,162.04355808656038,8.176899772209568
+appCat.communication,275,32.03221454545454,4.812665454545455
+appCat.other,100,43.515690000000006,4.97304
+appCat.social,63,45.351396825396826,5.456968253968255
+appCat.entertainment,33,27.26378787878788,3.43069696969697
+appCat.finance,5,19.693599999999996,4.5062
+appCat.office,4,16.47925,5.908
+appCat.travel,3,37.49,2.3663333333333334
+appCat.game,2,282.1555,23.625999999999998
+appCat.utilities,2,59.8665,3.1315
+appCat.unknown,0,,
+appCat.weather,0,,
