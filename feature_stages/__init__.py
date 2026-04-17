@@ -13,5 +13,14 @@ from .lstm_standardization import (
     save_standardized_lstm_dataset,
     standardize_lstm_dataframe,
 )
+from .lstm_classifier_pipeline import (
+    COMPACT_LSTM_FEATURES,
+    LSTMClassifierData,
+    MoodLSTMClassifier,
+    build_lstm_dataloaders,
+    evaluate_lstm_classifier,
+    prepare_lstm_classifier_data,
+    train_lstm_classifier,
+)
 from .final2_feature_set import FINAL2_FEATURES, add_final2_candidate_features
 from .feature_set_comparison import get_feature_set, prepare_feature_split, quick_rf_compare
