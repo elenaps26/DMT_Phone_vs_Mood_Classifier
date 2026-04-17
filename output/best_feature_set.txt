@@ -19,8 +19,7 @@ is_weekend
 valence_delta1
 activity_delta1
 high_activity_day
-valence_dev_from_user_mean
-screen_delta1
+mood_user_std_past
 
-Validation weighted F1: 0.590
-Test weighted F1: 0.524
+Validation weighted F1: 0.607
+Test weighted F1: 0.485

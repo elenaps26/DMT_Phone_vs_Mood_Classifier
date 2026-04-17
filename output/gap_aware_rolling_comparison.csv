@@ -1,0 +1,15 @@
+type,configuration,feature_set,value
+missingness,current,mood_roll5_mean,4.28
+missingness,gapaware,mood_roll5_mean,4.69
+missingness,current,mood_roll5_std,4.28
+missingness,gapaware,mood_roll5_std,4.69
+missingness,current,circumplex.valence_roll5_mean,4.28
+missingness,gapaware,circumplex.valence_roll5_mean,4.69
+missingness,current,activity_roll5_mean,10.77
+missingness,gapaware,activity_roll5_mean,10.77
+weighted_f1_test,current,full_30,0.495
+weighted_f1_test,gapaware,full_30,0.522
+weighted_f1_test,current,base_19,0.522
+weighted_f1_test,gapaware,base_19,0.505
+weighted_f1_test,current,best_nonpersonal_21,0.524
+weighted_f1_test,gapaware,best_nonpersonal_21,0.521

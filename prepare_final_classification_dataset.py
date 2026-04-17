@@ -45,15 +45,26 @@ def add_safe_engineered_features(df: pd.DataFrame) -> pd.DataFrame:
     def past_expanding_mean(series: pd.Series) -> pd.Series:
         return series.shift(1).expanding(min_periods=3).mean()
 
+    def past_expanding_std(series: pd.Series) -> pd.Series:
+        return series.shift(1).expanding(min_periods=5).std()
+
+    df["mood_user_mean_past"] = grouped["mood"].transform(past_expanding_mean)
+    df["mood_user_std_past"] = grouped["mood"].transform(past_expanding_std)
     df["valence_user_mean_past"] = grouped["circumplex.valence"].transform(past_expanding_mean)
     df["activity_user_mean_past"] = grouped["activity"].transform(past_expanding_mean)
     df["screen_user_mean_past"] = grouped["screen"].transform(past_expanding_mean)
 
+    df["mood_dev_from_user_mean"] = df["mood"] - df["mood_user_mean_past"]
     df["valence_dev_from_user_mean"] = (
         df["circumplex.valence"] - df["valence_user_mean_past"]
     )
     df["activity_dev_from_user_mean"] = df["activity"] - df["activity_user_mean_past"]
     df["screen_dev_from_user_mean"] = df["screen"] - df["screen_user_mean_past"]
+
+    # Relative-to-baseline mood can be informative when users differ strongly in baseline level.
+    df["mood_z_from_user_mean"] = (
+        (df["mood"] - df["mood_user_mean_past"]) / df["mood_user_std_past"]
+    )
 
     # Rebuild high_activity_day from past data only.
     # This keeps the feature while avoiding future leakage from full-series thresholds.
@@ -102,6 +113,10 @@ def build_final_dataset() -> pd.DataFrame:
         "activity_missing",
         "screen_missing",
         "valence_missing",
+        "mood_user_mean_past",
+        "mood_user_std_past",
+        "mood_dev_from_user_mean",
+        "mood_z_from_user_mean",
         "valence_dev_from_user_mean",
         "activity_dev_from_user_mean",
         "screen_dev_from_user_mean",
